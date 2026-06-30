@@ -37,7 +37,7 @@ button {
 input {
     height: 36px;
     margin-right: 15px;
-
+    border-radius: 5px;
 }
 
 .check {
@@ -50,6 +50,22 @@ input {
 
 button:hover {
     background-color: peachpuff;
+    cursor: pointer;
+}
+
+.instructions {
+    background-color: #32297A;
+    color: #F9F5F7;
+    width: 38%;
+    padding: 19px;
+    margin-top: 10px;
+    font-weight: bolder;
+    border-radius: 13px;
+    font-size: 18px;
+}
+
+.red-text {
+    color: red;
 }
 
 
